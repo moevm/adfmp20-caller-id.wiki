@@ -1,7 +1,7 @@
 # Макет пользовательского интерфейса
 
-Здесь можно [посмотреть](samples/UI.pdf) в хорошем качестве
+Здесь можно [посмотреть](https://github.com/moevm/adfmp20-caller-id/raw/master/docs/UI.pdf) в хорошем качестве
 
-Здесь можно [скачать](samples/UI.pdf) PDF
+Здесь можно [скачать](https://github.com/moevm/adfmp20-caller-id/raw/master/docs/UI.pdf) PDF
 
-![](https://github.com/moevm/adfmp20-caller-id/blob/master/samples/UI.png)
+![](https://github.com/moevm/adfmp20-caller-id/blob/master/docs/UI.png)
